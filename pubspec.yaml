@@ -1,5 +1,5 @@
-name: lab2_flutter_gui
-description: 'SSW3401 Lab 2: Understanding the Basics of Flutter GUI.'
+name: lab3_flutter_gui
+description: 'SSW3401 Lab 3: Understanding Advanced Flutter GUI.'
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -21,4 +21,4 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
-    - assets/images/logo.png
+    - assets/images/

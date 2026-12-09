@@ -21,3 +21,9 @@ It uses direct IconData constants for compatibility with current Flutter.
 - Package: https://pub.dev/packages/fluentui_icons/versions/1.0.0
 - Copyright (c) 2020 Alberto Bonacina.
 - License: MIT; the original license is included in `third_party/fluentui_icons/LICENSE`.
+
+## Hotel, cabin and payment images
+
+The bundled one.png, two.png, three.png, sit.jpg and visa.png images come
+from the same tutorial asset collection as the Lab 2 logo.
+Source: https://github.com/theMistDev/ticket-booking-app/tree/main/assets/images

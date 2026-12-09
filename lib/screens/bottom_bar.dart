@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 
 import '../utils/app_styles.dart';
 import 'home_screen.dart';
+import 'ticket_screen.dart';
+import 'search_screen.dart';
 
 class BottomBar extends StatefulWidget {
   const BottomBar({super.key});
@@ -14,11 +16,11 @@ class BottomBar extends StatefulWidget {
 class _BottomBarState extends State<BottomBar> {
   int _selectedIndex = 0;
 
-  static const _pages = <Widget>[
-    HomeScreen(),
-    Text('Search'),
-    Text('Tickets'),
-    Text('Profile'),
+  List<Widget> get _pages => <Widget>[
+    HomeScreen(onSearch: () => _onItemTapped(1)),
+    const SearchScreen(),
+    const TicketScreen(),
+    const Center(child: Text('Profile')),
   ];
 
   void _onItemTapped(int index) {
@@ -30,11 +32,10 @@ class _BottomBarState extends State<BottomBar> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('My tickets'), centerTitle: true),
       body: SafeArea(
         child: Center(
           key: const ValueKey('page-content'),
-          child: _pages[_selectedIndex],
+          child: IndexedStack(index: _selectedIndex, children: _pages),
         ),
       ),
       bottomNavigationBar: BottomNavigationBar(

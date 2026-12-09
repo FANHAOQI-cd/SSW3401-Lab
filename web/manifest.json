@@ -1,11 +1,11 @@
 {
-    "name": "lab2_flutter_gui",
-    "short_name": "lab2_flutter_gui",
+    "name": "Book Tickets",
+    "short_name": "Book Tickets",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "description": "SSW3401 Lab 3 ticket and hotel explorer.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
