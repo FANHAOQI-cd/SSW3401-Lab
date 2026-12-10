@@ -15,6 +15,8 @@ built into the Android Gradle Plugin. The minimum Android API level is 26.
 
 ## Demonstration
 
+The [Lab 1 demo video](demo/Lab1_Task2_Demo.mp4) shows the greeting, counter reset, and Activity lifecycle callbacks.
+
 1. Launch the app and observe Hello Android and the initial lifecycle callbacks.
 2. Tap Say hello three times and verify that the counter reaches three.
 3. Press Home and reopen the app. The counter remains unchanged, and the event
