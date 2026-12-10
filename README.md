@@ -12,6 +12,8 @@ covering the tutorial through the image display stage at approximately 03:03:00.
 - Selected-tab state managed with StatefulWidget and setState.
 - Shared text styles and bundled Fluent icons.
 
+The [Lab 2 demo video](demo/lab2-demo.mp4) shows the home screen and navigation between the four tabs.
+
 ## Run
 
 Tested with Flutter 3.47.8 and Dart 3.13.7.
