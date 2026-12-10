@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab 1 Android</string>
+    <string name="course_label">SSW3401 / LAB 1</string>
+    <string name="screen_title">My First Android App</string>
+    <string name="screen_description">A native Android app built with Kotlin.</string>
+    <string name="hello_android">Hello Android!</string>
+    <string name="hello_student">Hello, SSW3401!</string>
+    <string name="greet_button">Say hello</string>
+    <string name="reset_button">Reset counter</string>
+    <plurals name="tap_count">
+        <item quantity="one">Button tapped %d time</item>
+        <item quantity="other">Button tapped %d times</item>
+    </plurals>
+    <string name="lifecycle_title">Activity lifecycle</string>
+    <string name="state_created">Created</string>
+    <string name="state_started">Started</string>
+    <string name="state_resumed">Resumed · App is active</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_stopped">Stopped</string>
+    <string name="state_restarted">Restarted</string>
+    <string name="state_destroyed">Destroyed</string>
+    <string name="lifecycle_hint">Press Home, then reopen this app to see onPause, onStop and onRestart. Filter Logcat by ActivityLifecycle to see all callbacks.</string>
+</resources>
