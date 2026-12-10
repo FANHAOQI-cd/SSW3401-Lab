@@ -13,6 +13,8 @@ A Flutter GUI exercise continued from Lab 2. The assigned dbestech video runs fr
 
 The flight search accepts an airport code or city. An empty search lists all local entries. Passenger and payment details are fictional. Profile remains the navigation placeholder from Lab 2 at this video's endpoint.
 
+The [Lab 3 demo video](demo/Lab3_Demo.mp4) shows flight search, ticket details, and hotel browsing.
+
 ## Run
 
 Open this folder in Android Studio or VS Code with Flutter installed. From its terminal:
